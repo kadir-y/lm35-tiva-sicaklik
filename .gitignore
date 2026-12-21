@@ -1,0 +1,28 @@
+# Code Composer Studio build output
+Debug/
+Release/
+*.out
+*.map
+*.obj
+*.o
+*.d
+*.pp
+*.lib
+*.bin
+*.hex
+
+# CCS / Eclipse personal and temporary files
+.launches/
+.metadata/
+.jxbrowser.userdata/
+RemoteSystemsTempFiles/
+*.launch
+.settings/org.eclipse.cdt.debug.core.prefs
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.swp
+.vscode/
