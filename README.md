@@ -2,6 +2,10 @@
 
 Adds reading an **LM35** temperature sensor with **ADC0** to the UART-settable clock from [tiva-uart-clock](https://github.com/kadir-y/tiva-uart-clock). The measurement can be requested from the PC serial port application.
 
+![Tiva C LaunchPad with 16x2 LCD and LM35 on a breadboard](docs/hardware.jpg)
+
+*Running on the board: line 1 shows the text sent from the PC (`Hello World`), line 2 shows the clock and the raw LM35 ADC value.*
+
 ## What it does
 
 - **Timer0A** fires the clock interrupt every second and also triggers the ADC (`TimerControlTrigger`).
